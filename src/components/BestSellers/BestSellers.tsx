@@ -22,11 +22,9 @@ export const BestSellers = () => {
   const [products, setProducts] = useState<Product[]>([])
 
   useEffect(() => {
-    axios.get('https://masterclass.kimitsu.it-incubator.io/api/products')
-      .then((res) => {
-        const products = res.data;
-        setProducts(products)
-      })
+    axios.get<Product[]>('https://masterclass.kimitsu.it-incubator.io/api/products')
+      .then(res => setProducts(res.data))
+      .catch(err => console.error(err))
   }, []);
 
     return (
