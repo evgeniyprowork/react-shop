@@ -65,7 +65,8 @@
   margin-bottom: 30px;
 }
 
-.card button {
+.card button,
+.card a {
   background-color: white;
   border: 1px solid #2068F8;
   border-radius: 2px;
@@ -79,12 +80,20 @@
   margin-bottom: 36px;
   cursor: pointer;
 }
+.card a {
+  text-decoration: none;
+  text-align: center;
+}
 
 
-/* Страница продукта / товара */
+  /* Страница продукта / товара */
 
 /* Вернуться на главную страницу */
-.arrowBack img {
+.arrowBack {
+  cursor: pointer;
+}
+
+.arrowBack. img {
   margin-right: 10px;
 }
 
