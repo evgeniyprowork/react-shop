@@ -5,6 +5,7 @@ import rating from '../../assets/img/rating.svg';
 import cartWhite from '../../assets/img/cartWhite.svg';
 import {useParams} from "react-router";
 import {ButtonBack} from "../Buttons/ButtonBack/ButtonBack.tsx";
+import {Reviews} from "../Reviews/Reviews.tsx";
 
 export const Product = () => {
   const [product, setProduct] = useState<ProductType | null>(null)
@@ -68,6 +69,8 @@ export const Product = () => {
           </button>
         </div>
       </div>
+
+      <Reviews />
     </div>
   )
 }
